@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pr-review-comment-triage-bot"
+version = "0.1.0"
+description = "Parses, deduplicates, and prioritizes automated and human PR review threads by severity, file locality, and actionable patchability"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+pr-review-comment-triage-bot = "pr_review_comment_triage_bot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pr_review_comment_triage_bot*"]
